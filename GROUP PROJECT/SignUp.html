@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital School | Sign Up</title>
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1c2daf;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .signup-container {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      margin: 40px 0;
+    }
+
+    footer {
+      background: #1a1a1a;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #4da6ff;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .navbar .nav-link.active {
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Digital School</a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="Aboutus.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="Contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Signup.html">Sign Up</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container d-flex justify-content-center align-items-center flex-grow-1">
+  <div class="signup-container col-lg-8">
+
+    <h2 class="mb-4 text-center">Create Your Account</h2>
+
+    <form class="row g-3 needs-validation" novalidate>
+
+      <div class="col-md-6">
+        <label class="form-label">First Name</label>
+        <input type="text" class="form-control" name="firstName" required>
+        <div class="invalid-feedback">Please enter your first name.</div>
+      </div>
+
+         <div class="col-md-6">
+        <label class="form-label">Last Name</label>
+        <input type="text" class="form-control" name="lastName" required>
+        <div class="invalid-feedback">Please enter your last name.</div>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Username</label>
+        <div class="input-group has-validation">
+          <span class="input-group-text">@</span>
+          <input type="text" class="form-control" name="username" required>
+          <div class="invalid-feedback">Please choose a username.</div>
+        </div>
+      </div>
+
+  
+      <div class="col-md-6">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" name="email" required>
+        <div class="invalid-feedback">Please enter a valid email.</div>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">City</label>
+        <input type="text" class="form-control" name="city" required>
+        <div class="invalid-feedback">Please enter your city.</div>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">State</label>
+        <select class="form-select" name="state" required>
+          <option selected disabled value="">Choose...</option>
+          <option>Kosovo</option>
+          <option>Albania</option>
+          <option>North Macedonia</option>
+          <option>Belgium</option>
+          <option>Slovenia</option>
+          <option>Bosnia and Herzegovina</option>
+          <option>Germany</option>      
+        </select>
+        <div class="invalid-feedback">Please select a state.</div>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Zip Code</label>
+        <input type="text" class="form-control" name="zip" required>
+        <div class="invalid-feedback">Please enter a zip code.</div>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" name="password" minlength="6" required>
+        <div class="invalid-feedback">Password must be at least 6 characters.</div>
+      </div>
+
+    
+      <div class="col-12">
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" required>
+          <label class="form-check-label">
+            I agree to the terms and conditions
+          </label>
+          <div class="invalid-feedback">
+            You must agree before submitting.
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 text-center">
+        <button class="btn btn-primary px-5" type="submit">
+          Sign Up
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+
+
+
+
+<script>
+(() => {
+  'use strict'
+  const forms = document.querySelectorAll('.needs-validation')
+
+  Array.from(forms).forEach(form => {
+    form.addEventListener('submit', event => {
+      if (!form.checkValidity()) {
+        event.preventDefault()
+        event.stopPropagation()
+      } else {
+        event.preventDefault()
+        alert('Welcome to Digital School!')
+        form.reset()
+        form.classList.remove('was-validated')
+      }
+
+      form.classList.add('was-validated')
+    }, false)
+  })
+})()
+</script>
+
+<footer>
+  <p>© 2026 Digital School | All Rights Reserved</p>
+  <p>
+    <a href="#">Privacy Policy</a> |
+    <a href="#">Terms & Conditions</a>
+  </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

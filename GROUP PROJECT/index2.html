@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital School</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="style2.css">
+</head>
+<body>
+
+   
+    <header>
+        <h1>Digital School</h1>
+        <p>Come to our school to learn Coding!</p>
+    </header>
+
+    
+    <nav>
+        <a onclick="scrollToSection('about')">About</a>
+        <a onclick="scrollToSection('features')">Features</a>
+        <a onclick="scrollToSection('courses')">Courses</a>
+        <a onclick="scrollToSection('contact')">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Digital School</h2>
+        <p>
+            Digital School is an innovative online learning platform that provides 
+            students access to quality education anytime, anywhere.
+        </p>
+    </section>
+
+    <section id="features">
+        <h2>Our Features</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Online Classes</h3>
+                <p>Live interactive classes with expert teachers.</p>
+            </div>
+            <div class="card">
+                <h3>Learning Code!</h3>
+                <p>In Our School We Learn Programming Languages Like: HTML, CSS, JavaScript, Python, PHP, MySQL etc.</p>
+            </div>
+            <div class="card">
+                <h3>In Wich Days We Learn?</h3>
+                <p>We Learn 3 Times a Week: Monday-Wednesday-Friday</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="courses">
+        <h2>Popular Coding Languages</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS, and JavaScript.</p>
+                <button class="btn" onclick="enrollCourse('Web Development')">Enroll</button>
+            </div>
+            <div class="card">
+                <h3>Saving Data</h3>
+                <p>Learn Python and PHP.</p>
+                <button class="btn" onclick="enrollCourse('Data Science')">Enroll</button>
+            </div>
+            <div class="card">
+                <h3>Making Games:</h3>
+                <p>Code, Scratch etc.</p>
+                <button class="btn" onclick="enrollCourse('Graphic Design')">Enroll</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button class="btn" type="submit">Send Message</button>
+        </form>
+    </section>
+
+<div class="dsbot-button" onclick="toggleChat()">DS</div>
+
+<div class="dsbot-chat" id="dsbotChat">
+<div class="dsbot-header">DS Bot</div>
+<div class="dsbot-messages" id="messages">
+<div class="dsbot-msg dsbot-bot">
+Hi!
+I'm a DS bot. 
+Ask more about Digital School.
+</div>
+</div>
+<div class="dsbot-input">
+<input type="text" id="userInput" placeholder="Ask you're Question..." />
+<button onclick="sendMessage()">Send</button>
+</div>
+</div>
+
+
+
+    <footer>
+        <p>© 2026 Digital School Project | Group Project EI AB.</p>
+    </footer>
+
+    
+    <script type="text/javascript" src="script2.js"></script>
+</body>
+</html>
